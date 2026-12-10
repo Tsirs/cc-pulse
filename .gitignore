@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Build & Release artifacts
+.build/
+dist/
+*.app/
+*.zip
+*.dmg
+*.sha256
+*.icns
+*.iconset/
+
+# Xcode / Swift
+.swiftpm/
+xcuserdata/
+*.xcodeproj/
+*.xcworkspace/
+
+# Local config & temp files
+.env
+.env.*
+*.log
+*.swp
+*~
