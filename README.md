@@ -2,6 +2,28 @@
 
 原生 macOS 多源 AI 额度监测悬浮栏（SwiftUI + AppKit），将常用 AI 编程与对话工具的 5h / 7d 窗口用量或余额聚合成一体化的顶部灵动刘海 / 顶栏视图。
 
+## 界面预览
+
+### 1. 有刘海屏（MacBook 内置屏）
+
+折叠态与硬件刘海严格等高（32pt，0 像素侵入应用区），纯黑双翼向两侧延展展示 5h/7d 精简数值与极细进度条：
+
+![有刘海屏双翼折叠态](assets/preview-notch-collapsed.png)
+
+### 2. 无刘海屏（外接宽屏主显示器）
+
+当外接无刘海显示屏作为主显示器时，自动移至外接屏顶部居中显示清晰文字版顶栏，菜单栏右上角仅保留纯环形小图标：
+
+![无刘海外接主屏顶栏折叠态](assets/preview-external-collapsed.png)
+
+鼠标悬停或单击时，保持左右宽度严格不变，以弹簧物理动画原地向下三列并排展开详情面板，鼠标移走自动平滑收回：
+
+![外接宽屏等宽三列并排展开态](assets/preview-external-expanded.png)
+
+点击支持多节点的卡片（如多账号 Claude），可在下方顺滑展开各节点明细托盘：
+
+![多节点明细展开态](assets/preview-external-subnodes.png)
+
 ## 核心特性
 
 - **原生 SwiftUI + AppKit 实现**：零第三方依赖，仅依赖系统框架与 `sqlite3`，内存与 CPU 占用轻。
