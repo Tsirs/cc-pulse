@@ -112,6 +112,14 @@ open "/Applications/CC Pulse.app"
 - **网络请求透明**：仅在启用对应监测源时，向你本机配置或显式填写的接口地址（及 Codex 官方 `chatgpt.com/backend-api/wham/usage`）发起只读 GET 查询。
 - **凭据本地保护**：自定义数据源配置（含可选 API Key）仅存储在 `~/Library/Application Support/CCPulse/sources.json`，并以 POSIX `0600`（仅当前用户可读写）权限保存。
 
+## 赞助支持
+
+如果 CC Pulse 对你的日常工作有帮助，欢迎使用支付宝请作者喝杯咖啡 ☕
+
+<p align="left">
+  <img src="assets/alipay-qr.png" alt="支付宝赞助二维码" width="220" />
+</p>
+
 ## License
 
 [MIT License](LICENSE)
