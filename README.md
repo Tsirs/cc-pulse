@@ -1,4 +1,9 @@
-# CC Pulse
+# CC Pulse — macOS 灵动刘海 AI 用量监控（Claude Code / Codex / Antigravity）
+
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-000000?logo=apple)
+![Apple Silicon](https://img.shields.io/badge/Arch-Apple%20Silicon-0A84FF)
+![SwiftUI](https://img.shields.io/badge/Built%20with-SwiftUI%20%2B%20AppKit-F05138?logo=swift&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-2EA44F)
 
 原生 macOS 多源 AI 额度监测悬浮栏（SwiftUI + AppKit），将常用 AI 编程与对话工具的 5h / 7d 窗口用量或余额聚合成一体化的顶部灵动刘海 / 顶栏视图。
 
